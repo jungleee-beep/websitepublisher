@@ -474,7 +474,7 @@
     "color": "#5a4fa0",
     "tagline": "",
     "bio": [
-      "Anna Wray is the author of the Dr Claire Shaw novels: The Patient Who Never Lied (Book One), The Good Husband (Book Two), What the Patient Knew (Book Three), The Last Appointment (Book Four), The Patient Upstairs (Book Five), The Doctor in the Chair (Book Six) and The Woman in Room Seven (Book Seven)."
+      "Anna Wray is the author of the Dr Claire Shaw novels, a psychological mystery series set in West Yorkshire, from The Patient Who Never Lied (Book One) to Someone Else’s Childhood (Book Ten)."
     ],
     "links": {},
     "books": [
@@ -528,6 +528,27 @@
         "amazon": "https://mybook.to/room7",
         "description": "A Dr Claire Shaw novel.",
         "series": "Dr Claire Shaw series, Book 7"
+      },
+      {
+        "title": "The Memory She Never Had",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/memorynever",
+        "description": "A Dr Claire Shaw novel.",
+        "series": "Dr Claire Shaw series, Book 8"
+      },
+      {
+        "title": "The Silence Between Sessions",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/betweensessions",
+        "description": "A Dr Claire Shaw novel.",
+        "series": "Dr Claire Shaw series, Book 9"
+      },
+      {
+        "title": "Someone Else’s Childhood",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/someonelse",
+        "description": "A Dr Claire Shaw novel.",
+        "series": "Dr Claire Shaw series, Book 10"
       }
     ]
   },
