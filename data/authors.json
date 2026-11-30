@@ -585,7 +585,7 @@
     "color": "#587a38",
     "tagline": "",
     "bio": [
-      "Dr. Saiyed Ali Al-Razavi writes non-fiction on Shia Islam. His 10 books include histories such as The Field of Karbala and Tears of the Ummah, guides such as The Shia Muslim Handbook and Raising Shia Children in the West, and Whispers to the Divine, a guide to popular Shia supplications."
+      "Dr. Saiyed Ali Al-Razavi writes non-fiction on Shia Islam. His 11 books include histories such as The Field of Karbala and Tears of the Ummah, guides such as The Shia Muslim Handbook and Raising Shia Children in the West, Ziyarat, a pilgrim's guide to the holy shrines of Iraq, Iran and Syria, and Whispers to the Divine, a guide to popular Shia supplications."
     ],
     "links": {
       "email": "drsaiyedrazavi@gmail.com"
@@ -661,6 +661,12 @@
         "amazon": "https://mybook.to/WhisperstotheDivine",
         "description": "An intimate collection of reflections on prayer, longing and closeness to Allah. It draws readers toward the quieter, more personal dimensions of spiritual life.",
         "series": "The Living Shia Tradition"
+      },
+      {
+        "title": "Ziyarat: The Complete Pilgrim's Guide",
+        "category": "Non-fiction",
+        "amazon": "https://mybook.to/ZiyaratGuide",
+        "description": "The complete pilgrim's guide to the holy shrines of Iraq, Iran and Syria."
       }
     ]
   }

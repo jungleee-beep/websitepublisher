@@ -1,10 +1,10 @@
 {
  "": {
-  "hash": "163d7fede0dd",
+  "hash": "a2c684154c3f",
   "date": "2026-11-30"
  },
  "authors/": {
-  "hash": "be64465119f7",
+  "hash": "144a3a59a6f1",
   "date": "2026-11-30"
  },
  "authors/yusuf-hasan/": {
@@ -48,8 +48,8 @@
   "date": "2026-11-02"
  },
  "authors/dr-saiyed-ali-al-razavi/": {
-  "hash": "b4daa57ddda1",
-  "date": "2026-11-02"
+  "hash": "6efa37f484f9",
+  "date": "2026-11-30"
  },
  "books/any-other-business/": {
   "hash": "a1a13bc40874",
@@ -312,44 +312,48 @@
   "date": "2026-11-02"
  },
  "books/the-field-of-karbala/": {
-  "hash": "e615e62e66e9",
-  "date": "2026-11-02"
+  "hash": "0398d01a42f7",
+  "date": "2026-11-30"
  },
  "books/daughters-of-revelation/": {
-  "hash": "950b22e6ca50",
-  "date": "2026-11-02"
+  "hash": "7ff66c3af539",
+  "date": "2026-11-30"
  },
  "books/raising-shia-children-in-the-west/": {
-  "hash": "3a175af2914c",
-  "date": "2026-11-02"
+  "hash": "8bfa043cc5e8",
+  "date": "2026-11-30"
  },
  "books/understanding-the-twelve-imams/": {
-  "hash": "223cc502ec31",
-  "date": "2026-11-02"
+  "hash": "61daeb1c0089",
+  "date": "2026-11-30"
  },
  "books/the-shia-muslim-handbook/": {
-  "hash": "0e6c91caabd5",
-  "date": "2026-11-02"
+  "hash": "614dd86a3156",
+  "date": "2026-11-30"
  },
  "books/the-next-marja/": {
-  "hash": "de565e05e965",
-  "date": "2026-11-02"
+  "hash": "19f3530fa044",
+  "date": "2026-11-30"
  },
  "books/the-shia-islam-you-ve-heard-about/": {
-  "hash": "8b8a28ff6333",
-  "date": "2026-11-02"
+  "hash": "c103e5a667f2",
+  "date": "2026-11-30"
  },
  "books/understanding-the-shia/": {
-  "hash": "09179fdd1b5d",
-  "date": "2026-11-02"
+  "hash": "a8a3168798d5",
+  "date": "2026-11-30"
  },
  "books/tears-of-the-ummah/": {
-  "hash": "9d4e7ceaa258",
-  "date": "2026-11-02"
+  "hash": "aff35e547f3c",
+  "date": "2026-11-30"
  },
  "books/whispers-to-the-divine/": {
-  "hash": "ce313dfdc29d",
-  "date": "2026-11-02"
+  "hash": "8816e1b2cb02",
+  "date": "2026-11-30"
+ },
+ "books/ziyarat-the-complete-pilgrim-s-guide/": {
+  "hash": "826e80cee15e",
+  "date": "2026-11-30"
  },
  "series/returning-to-allah/": {
   "hash": "606fc342e589",
