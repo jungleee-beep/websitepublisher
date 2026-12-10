@@ -119,3 +119,4 @@ p.about{max-width:700px}
 .cover-stack img{left:0;top:calc((2 - var(--i)) * 16px)}
 }
 @media (prefers-color-scheme:dark){.author-genre{color:color-mix(in srgb,var(--c) 50%,#fff)}}
+.book-page-info .subtitle{font:600 1.15rem/1.35 Arial,sans-serif;color:var(--muted);margin:-.2em 0 .9em}

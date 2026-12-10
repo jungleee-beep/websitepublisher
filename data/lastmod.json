@@ -1,6 +1,6 @@
 {
  "": {
-  "hash": "79f6cd10efc6",
+  "hash": "8b11c345d8e0",
   "date": "2026-12-10"
  },
  "authors/": {
@@ -20,7 +20,7 @@
   "date": "2026-11-02"
  },
  "authors/sage-norden-phd/": {
-  "hash": "f20318c65388",
+  "hash": "39b245824ed5",
   "date": "2026-12-10"
  },
  "authors/julian-vale/": {
@@ -52,315 +52,315 @@
   "date": "2026-11-30"
  },
  "books/any-other-business/": {
-  "hash": "a1a13bc40874",
-  "date": "2026-11-02"
+  "hash": "6d687a293849",
+  "date": "2026-12-10"
  },
  "books/the-fare/": {
-  "hash": "0c24a98362e6",
-  "date": "2026-11-02"
+  "hash": "5d914596accb",
+  "date": "2026-12-10"
  },
  "books/the-empty-cab/": {
-  "hash": "1c31648e7ee4",
-  "date": "2026-11-02"
+  "hash": "630815ffccb7",
+  "date": "2026-12-10"
  },
  "books/paid-in-full/": {
-  "hash": "1fb1e8150732",
-  "date": "2026-11-02"
+  "hash": "0ede15898005",
+  "date": "2026-12-10"
  },
  "books/sorry-we-re-open/": {
-  "hash": "e345e5812fe2",
-  "date": "2026-11-02"
+  "hash": "5c5df99272cb",
+  "date": "2026-12-10"
  },
  "books/before-you-go/": {
-  "hash": "5661912d25b9",
-  "date": "2026-11-02"
+  "hash": "68a4dff24d81",
+  "date": "2026-12-10"
  },
  "books/who-runs-the-mosque/": {
-  "hash": "4894054c5024",
-  "date": "2026-11-02"
+  "hash": "8a7eb69ed9fc",
+  "date": "2026-12-10"
  },
  "books/the-hive-that-forgot-how-to-build/": {
-  "hash": "caaa588a6718",
-  "date": "2026-11-02"
+  "hash": "2502229eb2c5",
+  "date": "2026-12-10"
  },
  "books/the-man-they-could-not-stop/": {
-  "hash": "a76977af2dc4",
-  "date": "2026-11-02"
+  "hash": "d9e180928450",
+  "date": "2026-12-10"
  },
  "books/still-your-heart/": {
-  "hash": "e972177fa920",
-  "date": "2026-11-02"
+  "hash": "9f5075bea9c8",
+  "date": "2026-12-10"
  },
  "books/wait-with-grace/": {
-  "hash": "8fa2ec7b9cc2",
-  "date": "2026-11-02"
+  "hash": "817a3690ed8e",
+  "date": "2026-12-10"
  },
  "books/raise-your-hands/": {
-  "hash": "6baf80d0aa3e",
-  "date": "2026-11-02"
+  "hash": "7e647066b318",
+  "date": "2026-12-10"
  },
  "books/come-back/": {
-  "hash": "fe0dc2f8b1d0",
-  "date": "2026-11-02"
+  "hash": "9662036fa19f",
+  "date": "2026-12-10"
  },
  "books/count-your-blessings/": {
-  "hash": "36e9e8025422",
-  "date": "2026-11-02"
+  "hash": "f186437374f9",
+  "date": "2026-12-10"
  },
  "books/polish-the-mirror/": {
-  "hash": "e7bea6ad4233",
-  "date": "2026-11-02"
+  "hash": "385516524c35",
+  "date": "2026-12-10"
  },
  "books/pack-light/": {
-  "hash": "0cd1250390c3",
-  "date": "2026-11-02"
+  "hash": "3dc593d57574",
+  "date": "2026-12-10"
  },
  "books/enough/": {
-  "hash": "2b0d360b1642",
-  "date": "2026-11-02"
+  "hash": "131d87b5409f",
+  "date": "2026-12-10"
  },
  "books/trust-the-plan/": {
-  "hash": "7f9a09682bd8",
-  "date": "2026-11-02"
+  "hash": "ed4282d57311",
+  "date": "2026-12-10"
  },
  "books/before-you-sleep/": {
-  "hash": "774f109900a6",
-  "date": "2026-11-02"
+  "hash": "470352807138",
+  "date": "2026-12-10"
  },
  "books/the-daily-heart/": {
-  "hash": "71af429ff42a",
-  "date": "2026-11-02"
+  "hash": "2ca5a0d71910",
+  "date": "2026-12-10"
  },
  "books/the-light-of-divine-wisdom/": {
-  "hash": "54c10e88441c",
-  "date": "2026-11-02"
+  "hash": "fce4bc248c51",
+  "date": "2026-12-10"
  },
  "books/conversations-with-allah-the-al-sam/": {
-  "hash": "20cb8c824ec2",
-  "date": "2026-11-02"
+  "hash": "67b802e340e7",
+  "date": "2026-12-10"
  },
  "books/shared-light/": {
-  "hash": "1138807f67e4",
-  "date": "2026-11-02"
+  "hash": "ac81a88c855b",
+  "date": "2026-12-10"
  },
  "books/the-5-intoxicants/": {
-  "hash": "83aac0718a81",
-  "date": "2026-11-02"
+  "hash": "51165cccbc0b",
+  "date": "2026-12-10"
  },
  "books/the-lost-and-found/": {
-  "hash": "158665d938ac",
-  "date": "2026-11-02"
+  "hash": "0da7ca226813",
+  "date": "2026-12-10"
  },
  "books/ninety-days-more/": {
-  "hash": "673fc3b3d41c",
-  "date": "2026-11-02"
+  "hash": "30a66d5f4fe9",
+  "date": "2026-12-10"
  },
  "books/the-jobs-we-blamed-on-machines/": {
-  "hash": "c9f9fb4a3817",
-  "date": "2026-11-02"
+  "hash": "22d781600c66",
+  "date": "2026-12-10"
  },
  "books/the-ally-we-never-question/": {
-  "hash": "57188e1c0f66",
+  "hash": "eae73d501e28",
   "date": "2026-12-10"
  },
  "books/the-governments-we-unmade/": {
-  "hash": "b264300e62f6",
+  "hash": "efacc9402f4c",
   "date": "2026-12-10"
  },
  "books/the-dictators-we-love/": {
-  "hash": "0c652cb29b08",
+  "hash": "67a6a5670521",
   "date": "2026-12-10"
  },
  "books/the-country-that-stopped-learning/": {
-  "hash": "1211994562dc",
-  "date": "2026-11-02"
+  "hash": "497feb5ce4c2",
+  "date": "2026-12-10"
  },
  "books/owned/": {
-  "hash": "ad9e281ab8ef",
-  "date": "2026-11-02"
+  "hash": "8f0cbdd7e1cf",
+  "date": "2026-12-10"
  },
  "books/the-comfort-tax/": {
-  "hash": "4081c24975bd",
-  "date": "2026-11-02"
+  "hash": "1a115c450429",
+  "date": "2026-12-10"
  },
  "books/the-island-of-second-chances/": {
-  "hash": "9da57a3af1be",
-  "date": "2026-11-02"
+  "hash": "f4705022aac1",
+  "date": "2026-12-10"
  },
  "books/the-last-train-before-morning/": {
-  "hash": "20b562d0a1b2",
-  "date": "2026-11-02"
+  "hash": "c73c48a3d71e",
+  "date": "2026-12-10"
  },
  "books/the-ferryman/": {
-  "hash": "3b84a48b782b",
-  "date": "2026-11-02"
+  "hash": "7b0a55b0f4b2",
+  "date": "2026-12-10"
  },
  "books/the-gardener-of-forgotten-dreams/": {
-  "hash": "0f15c22e4045",
-  "date": "2026-11-02"
+  "hash": "2a872c78ab0d",
+  "date": "2026-12-10"
  },
  "books/the-shop-that-sold-lost-things/": {
-  "hash": "02f83693a3ed",
-  "date": "2026-11-02"
+  "hash": "1c6857983457",
+  "date": "2026-12-10"
  },
  "books/the-library-of-unwritten-lives/": {
-  "hash": "4b5e2b4f71fe",
-  "date": "2026-11-02"
+  "hash": "26878f18c37e",
+  "date": "2026-12-10"
  },
  "books/the-man-who-collected-tomorrows/": {
-  "hash": "8810f626dcc3",
-  "date": "2026-11-02"
+  "hash": "78152bfbc20e",
+  "date": "2026-12-10"
  },
  "books/the-man-who-gave-away-his-name/": {
-  "hash": "3910292fbc85",
-  "date": "2026-11-02"
+  "hash": "eec7e9bd4433",
+  "date": "2026-12-10"
  },
  "books/the-house-with-seven-doors/": {
-  "hash": "5c95a738191e",
-  "date": "2026-11-02"
+  "hash": "9fead5f670ed",
+  "date": "2026-12-10"
  },
  "books/the-castle-at-the-end-of-the-road/": {
-  "hash": "428719037b00",
-  "date": "2026-11-02"
+  "hash": "34376478778a",
+  "date": "2026-12-10"
  },
  "books/the-garden-across-the-street/": {
-  "hash": "8a894ae949d9",
-  "date": "2026-11-02"
+  "hash": "9931aa667eb2",
+  "date": "2026-12-10"
  },
  "books/the-clockmaker-who-stopped-time/": {
-  "hash": "df0c4453301b",
-  "date": "2026-11-02"
+  "hash": "959132761c43",
+  "date": "2026-12-10"
  },
  "books/the-uncollected/": {
-  "hash": "222e456a93d5",
-  "date": "2026-11-02"
+  "hash": "68982d594f9d",
+  "date": "2026-12-10"
  },
  "books/the-other-chair/": {
-  "hash": "4b67c3286b6f",
-  "date": "2026-11-02"
+  "hash": "db260917ae40",
+  "date": "2026-12-10"
  },
  "books/still-standing-keep-your-job/": {
-  "hash": "9dd5c89172e7",
-  "date": "2026-11-02"
+  "hash": "1222c4131355",
+  "date": "2026-12-10"
  },
  "books/weight-of-light/": {
-  "hash": "f9809accf5a6",
-  "date": "2026-11-02"
+  "hash": "f1075accf993",
+  "date": "2026-12-10"
  },
  "books/all-the-distance-between/": {
-  "hash": "18ac266508cf",
-  "date": "2026-11-02"
+  "hash": "6fce818bdc99",
+  "date": "2026-12-10"
  },
  "books/the-ordinary-infinite/": {
-  "hash": "4f600aef0f1e",
-  "date": "2026-11-02"
+  "hash": "79fcfa81e2b5",
+  "date": "2026-12-10"
  },
  "books/almost/": {
-  "hash": "d6f5cdb11d75",
-  "date": "2026-11-02"
+  "hash": "cc269c96fb96",
+  "date": "2026-12-10"
  },
  "books/estranged-by-choice/": {
-  "hash": "5b7493a62d0e",
-  "date": "2026-11-02"
+  "hash": "0cbc1fa7feae",
+  "date": "2026-12-10"
  },
  "books/the-trouble-with-us/": {
-  "hash": "86ec8dc372f8",
-  "date": "2026-11-02"
+  "hash": "adbfe5a18302",
+  "date": "2026-12-10"
  },
  "books/the-patient-who-never-lied/": {
-  "hash": "482423d6cecc",
-  "date": "2026-11-30"
+  "hash": "f1d75a96963f",
+  "date": "2026-12-10"
  },
  "books/the-good-husband/": {
-  "hash": "0f5a08d93bbd",
-  "date": "2026-11-30"
+  "hash": "5e37d09371eb",
+  "date": "2026-12-10"
  },
  "books/what-the-patient-knew/": {
-  "hash": "f743f97a79cd",
-  "date": "2026-11-30"
+  "hash": "050b97f8c78c",
+  "date": "2026-12-10"
  },
  "books/the-last-appointment/": {
-  "hash": "034f1597a987",
-  "date": "2026-11-30"
+  "hash": "b644084812a2",
+  "date": "2026-12-10"
  },
  "books/the-patient-upstairs/": {
-  "hash": "d1cebb94d24d",
-  "date": "2026-11-30"
+  "hash": "db34124ae8e6",
+  "date": "2026-12-10"
  },
  "books/the-doctor-in-the-chair/": {
-  "hash": "16452cb3b726",
-  "date": "2026-11-30"
+  "hash": "a2efa5d4e7da",
+  "date": "2026-12-10"
  },
  "books/the-woman-in-room-seven/": {
-  "hash": "8c1003a5af3b",
-  "date": "2026-11-30"
+  "hash": "c6aedbe86135",
+  "date": "2026-12-10"
  },
  "books/the-memory-she-never-had/": {
-  "hash": "dc393046ed5c",
-  "date": "2026-11-30"
+  "hash": "d60cac8c8d6a",
+  "date": "2026-12-10"
  },
  "books/the-silence-between-sessions/": {
-  "hash": "300c888d46bc",
-  "date": "2026-11-30"
+  "hash": "81c97516f219",
+  "date": "2026-12-10"
  },
  "books/someone-else-s-childhood/": {
-  "hash": "0cd6aab41e77",
-  "date": "2026-11-30"
+  "hash": "f41c75f172e8",
+  "date": "2026-12-10"
  },
  "books/the-first-year/": {
-  "hash": "36a7cc61be77",
-  "date": "2026-11-02"
+  "hash": "d573f404b7fb",
+  "date": "2026-12-10"
  },
  "books/the-field-of-karbala/": {
-  "hash": "05959cfe4e0f",
-  "date": "2026-11-30"
+  "hash": "f357b5ce4871",
+  "date": "2026-12-10"
  },
  "books/daughters-of-revelation/": {
-  "hash": "1bd01226df12",
-  "date": "2026-11-30"
+  "hash": "c1bbd6bc04b3",
+  "date": "2026-12-10"
  },
  "books/raising-shia-children-in-the-west/": {
-  "hash": "34bcb79a9dc1",
-  "date": "2026-11-30"
+  "hash": "42a867b30fc6",
+  "date": "2026-12-10"
  },
  "books/understanding-the-twelve-imams/": {
-  "hash": "70ed94ce09a0",
-  "date": "2026-11-30"
+  "hash": "3d80566b074b",
+  "date": "2026-12-10"
  },
  "books/the-shia-muslim-handbook/": {
-  "hash": "bda919c30263",
-  "date": "2026-11-30"
+  "hash": "7530675978c2",
+  "date": "2026-12-10"
  },
  "books/the-next-marja/": {
-  "hash": "7e15349c6ba3",
-  "date": "2026-11-30"
+  "hash": "bbd0936f3323",
+  "date": "2026-12-10"
  },
  "books/the-shia-islam-you-ve-heard-about/": {
-  "hash": "cefb3a5cf3ac",
-  "date": "2026-11-30"
+  "hash": "087b6bc923af",
+  "date": "2026-12-10"
  },
  "books/understanding-the-shia/": {
-  "hash": "c112cb8c90a0",
-  "date": "2026-11-30"
+  "hash": "c6c3e9db9d99",
+  "date": "2026-12-10"
  },
  "books/tears-of-the-ummah/": {
-  "hash": "cc5abe245800",
-  "date": "2026-11-30"
+  "hash": "40efae85c5eb",
+  "date": "2026-12-10"
  },
  "books/whispers-to-the-divine/": {
-  "hash": "e27372c1ad72",
-  "date": "2026-11-30"
+  "hash": "0c62403b592d",
+  "date": "2026-12-10"
  },
  "books/ziyarat-the-complete-pilgrim-s-guide/": {
-  "hash": "8f3ca7709204",
-  "date": "2026-11-30"
+  "hash": "f1481d18af82",
+  "date": "2026-12-10"
  },
  "series/returning-to-allah/": {
   "hash": "606fc342e589",
   "date": "2026-11-02"
  },
  "series/architecture-of-american-power/": {
-  "hash": "347687813c73",
+  "hash": "cad3fcc72223",
   "date": "2026-12-10"
  },
  "series/roads-not-taken/": {
