@@ -468,7 +468,7 @@
     "color": "#9a6222",
     "tagline": "",
     "bio": [
-      "Dev Malhotra is the author of The Trouble with Us, on what South Asians and the British get right, wrong and completely misunderstand about each other."
+      "Dev Malhotra is the author of The Trouble with Us, on what South Asians and the British get right, wrong and completely misunderstand about each other, and Your Patience Is Appreciated, a very British comedy about ten hours in A&E."
     ],
     "links": {},
     "books": [
@@ -477,6 +477,12 @@
         "category": "Non-fiction",
         "amazon": "https://mybook.to/troublewithus",
         "description": "A candid, humorous look at what British and South Asian cultures get right, wrong and spectacularly misunderstand about one another. From family and hospitality to identity and social expectations, it finds insight in the friction."
+      },
+      {
+        "title": "Your Patience Is Appreciated",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/PatienceAppreciated",
+        "description": "A very British comedy about ten hours in A&E."
       }
     ]
   },
@@ -486,7 +492,7 @@
     "color": "#5a4fa0",
     "tagline": "",
     "bio": [
-      "Anna Wray is the author of the Dr Claire Shaw novels, a psychological mystery series set in West Yorkshire, from The Patient Who Never Lied (Book One) to Someone Else’s Childhood (Book Ten)."
+      "Anna Wray is the author of two mystery series: the Dr Claire Shaw novels, a psychological mystery series set in West Yorkshire, from The Patient Who Never Lied (Book One) to Someone Else’s Childhood (Book Ten), and the Nell Calder series, beginning with The Witness Who Couldn’t Speak and The Man Who Always Said Yes."
     ],
     "links": {},
     "books": [
@@ -569,6 +575,20 @@
         "description": "Helen Carr discovers that official records say she died when she was nine years old.",
         "series": "Dr Claire Shaw series, Book 10",
         "long": "Helen Carr discovers that official records say she died when she was nine years old.\n\nHer search for her real identity leads to Dr Claire Shaw and a child who vanished in 1989.\n\nThe gripping final novel reveals the truth behind the mystery that has haunted Claire for forty years."
+      },
+      {
+        "title": "The Witness Who Couldn’t Speak",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/witnessspeak",
+        "description": "A Nell Calder mystery.",
+        "series": "The Nell Calder Series, Book 1"
+      },
+      {
+        "title": "The Man Who Always Said Yes",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/saidyes",
+        "description": "A Nell Calder mystery.",
+        "series": "The Nell Calder Series, Book 2"
       }
     ]
   },
