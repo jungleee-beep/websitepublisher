@@ -327,7 +327,7 @@ for (const b of allBooks) {
       {
         "@type": "Book", "@id": `${bUrl}#book`, name: b.title, url: bUrl,
         author: { "@id": `${aUrl}#author` }, publisher: { "@id": abs("#publisher") }, inLanguage: "en-GB",
-        genre: b.category || undefined, description: plain(b.long || b.description) || undefined, sameAs: [b.amazon],
+        genre: b.category || undefined, alternativeHeadline: b.subtitle || undefined, description: plain(b.long || b.description) || undefined, sameAs: [b.amazon],
         image: hasCover ? abs(coverFile(b)) : undefined,
         ...(ser ? { isPartOf: { "@type": "BookSeries", name: ser.name, url: abs(`series/${ser.slug}/`) } } : seriesName ? { isPartOf: { "@type": "BookSeries", name: seriesName[1] } } : {}),
       },
@@ -339,6 +339,7 @@ for (const b of allBooks) {
     <div class="book-page-cover">${cover(b, "../../", 260, true)}</div>
     <div class="book-page-info">
       <h1>${esc(b.title)}</h1>
+      ${b.subtitle ? `<p class="subtitle">${esc(b.subtitle)}</p>` : ""}
       ${ser ? `<p class="series">${ser.numbered ? `${esc(b.series.replace(/^.+?, ((?:Booklet|Book) \d+(?: of \d+)?)$/, "$1"))} in ` : "Part of "}<a href="../../series/${ser.slug}/">${esc(ser.name)}</a></p>` : b.series ? `<p class="series">${esc(b.series)}</p>` : ""}
       <p class="by">by <a href="../../authors/${a.slug}/">${esc(a.name)}</a></p>
       ${b.long ? paras(b.long) : b.description ? `<p class="lead">${esc(b.description)}</p>` : ""}
