@@ -60,12 +60,12 @@ for (const a of authors) {
     groups.get(s.name).push({ ...b, author: a, slug: slugify(b.title), num: s.num });
   }
   for (const [name, books] of groups) {
-    if (books.length < MIN_SERIES) continue;
+    if (books.length < MIN_SERIES && !(seriesMeta[name] || {}).collapse) continue;
     const meta = seriesMeta[name] || {};
     books.sort((x, y) => x.num - y.num);
     // optional "order" in data/series.json fixes the order of an un-numbered series
     if (meta.order) books.sort((x, y) => meta.order.indexOf(x.title) - meta.order.indexOf(y.title));
-    seriesList.push({ name, slug: meta.slug || slugify(name), intro: meta.intro || "", about: meta.about || [], numbered: books.every((x) => x.num > 0), author: a, books, category: books[0].category, unit: /Booklet/.test(books[0].series) ? "booklets" : "books" });
+    seriesList.push({ name, slug: meta.slug || slugify(name), intro: meta.intro || "", about: meta.about || [], comingSoon: meta.comingSoon || 0, numbered: books.every((x) => x.num > 0), author: a, books, category: books[0].category, unit: /Booklet/.test(books[0].series) ? "booklets" : "books" });
   }
 }
 const seriesByBook = new Map(seriesList.flatMap((s) => s.books.map((b) => [b.title, s])));
@@ -187,7 +187,7 @@ function seriesCard(s, depth, showAuthor) {
   return `<article class="book series-card" id="series-${s.slug}" data-cat="${catSlug(s.category)}">
   <a class="cover-link" href="${href}" tabindex="-1" aria-hidden="true">${stack}</a>
   <div class="book-info">
-    <p class="series-tag">Series &middot; ${s.books.length} ${s.unit}</p>
+    <p class="series-tag">Series &middot; ${s.books.length} ${s.unit}${s.comingSoon ? ` &middot; ${s.comingSoon} more coming soon` : ""}</p>
     <h3><a href="${href}">${esc(s.name)}</a></h3>
     ${showAuthor ? `<p class="by">by <a href="${root}authors/${s.author.slug}/">${esc(s.author.name)}</a></p>` : ""}
     ${s.intro ? `<p>${esc(s.intro)}</p>` : ""}
@@ -377,13 +377,14 @@ for (const s of seriesList) {
     ],
     body: `<div class="wrap section">
   <p class="crumb"><a href="../../">&larr; All books</a> &middot; <a href="../../authors/${a.slug}/">${esc(a.name)}</a></p>
-  <p class="series-tag">Series &middot; ${s.books.length} ${s.unit}</p>
+  <p class="series-tag">Series &middot; ${s.books.length} ${s.unit}${s.comingSoon ? ` &middot; ${s.comingSoon} more coming soon` : ""}</p>
   <h1>${esc(s.name)}</h1>
   <p class="by">by <a href="../../authors/${a.slug}/">${esc(a.name)}</a></p>
   ${s.intro ? `<p class="lead">${esc(s.intro)}</p>` : ""}
   ${s.about.map((p) => `<p class="about">${esc(p)}</p>`).join("\n  ")}
   <h2 class="sr-only">Books in this series</h2>
   <div class="book-list">${s.books.map((b) => bookCard(s.numbered ? b : { ...b, series: "" }, 2, false)).join("\n")}</div>
+  ${s.comingSoon ? `<p class="coming-soon"><strong>${s.comingSoon} more ${s.comingSoon === 1 ? "book" : "books"} in this series ${s.comingSoon === 1 ? "is" : "are"} coming soon.</strong></p>` : ""}
 </div>`,
   }));
 }
