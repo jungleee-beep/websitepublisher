@@ -90,13 +90,16 @@
     "long": "Sage Norden challenges the corporate claim that layoffs are the inevitable result of artificial intelligence. The book investigates how automation can become a convenient explanation for cost-cutting strategies and management choices already in motion. It asks readers to separate genuine technological change from the financial incentives and decisions that determine whose jobs disappear."
   },
   "The Ally We Never Question": {
-    "description": "An examination of political alliances and the assumptions that sustain them. It asks what governments and citizens overlook when strategic partnerships escape meaningful scrutiny."
+    "description": "An examination of political alliances and the assumptions that sustain them. It asks what governments and citizens overlook when strategic partnerships escape meaningful scrutiny.",
+    "series": "The Architecture of American Power"
   },
   "The Governments We Unmade": {
-    "description": "A critical look at the consequences of foreign intervention and political upheaval. It considers what follows when outside powers help dismantle governments but cannot control what comes next."
+    "description": "A critical look at the consequences of foreign intervention and political upheaval. It considers what follows when outside powers help dismantle governments but cannot control what comes next.",
+    "series": "The Architecture of American Power"
   },
   "The Dictators We Love": {
-    "description": "A challenging exploration of why powerful nations sometimes embrace authoritarian leaders. It exposes the tension between proclaimed democratic values and strategic convenience."
+    "description": "A challenging exploration of why powerful nations sometimes embrace authoritarian leaders. It exposes the tension between proclaimed democratic values and strategic convenience.",
+    "series": "The Architecture of American Power"
   },
   "The Country That Stopped Learning": {
     "description": "An argument about the costs of institutional stagnation and resistance to evidence. It explores what happens when a society loses its ability to question, adapt and learn."

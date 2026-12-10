@@ -1,7 +1,7 @@
 {
  "": {
-  "hash": "20c40f4b2b94",
-  "date": "2026-11-30"
+  "hash": "79f6cd10efc6",
+  "date": "2026-12-10"
  },
  "authors/": {
   "hash": "144a3a59a6f1",
@@ -20,7 +20,7 @@
   "date": "2026-11-02"
  },
  "authors/sage-norden-phd/": {
-  "hash": "c58b1938dbb9",
+  "hash": "f20318c65388",
   "date": "2026-12-10"
  },
  "authors/julian-vale/": {
@@ -160,16 +160,16 @@
   "date": "2026-11-02"
  },
  "books/the-ally-we-never-question/": {
-  "hash": "d4e56f8aea4a",
-  "date": "2026-11-02"
+  "hash": "57188e1c0f66",
+  "date": "2026-12-10"
  },
  "books/the-governments-we-unmade/": {
-  "hash": "837101c364cc",
-  "date": "2026-11-02"
+  "hash": "b264300e62f6",
+  "date": "2026-12-10"
  },
  "books/the-dictators-we-love/": {
-  "hash": "352d247f69ac",
-  "date": "2026-11-02"
+  "hash": "0c652cb29b08",
+  "date": "2026-12-10"
  },
  "books/the-country-that-stopped-learning/": {
   "hash": "1211994562dc",
@@ -358,6 +358,10 @@
  "series/returning-to-allah/": {
   "hash": "606fc342e589",
   "date": "2026-11-02"
+ },
+ "series/architecture-of-american-power/": {
+  "hash": "347687813c73",
+  "date": "2026-12-10"
  },
  "series/roads-not-taken/": {
   "hash": "87c368bbdc16",

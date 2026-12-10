@@ -61,8 +61,10 @@ for (const a of authors) {
   }
   for (const [name, books] of groups) {
     if (books.length < MIN_SERIES) continue;
-    books.sort((x, y) => x.num - y.num);
     const meta = seriesMeta[name] || {};
+    books.sort((x, y) => x.num - y.num);
+    // optional "order" in data/series.json fixes the order of an un-numbered series
+    if (meta.order) books.sort((x, y) => meta.order.indexOf(x.title) - meta.order.indexOf(y.title));
     seriesList.push({ name, slug: meta.slug || slugify(name), intro: meta.intro || "", about: meta.about || [], numbered: books.every((x) => x.num > 0), author: a, books, category: books[0].category, unit: /Booklet/.test(books[0].series) ? "booklets" : "books" });
   }
 }
