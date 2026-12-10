@@ -1,6 +1,6 @@
 {
  "": {
-  "hash": "485680c0aa2d",
+  "hash": "92cae7530600",
   "date": "2026-12-10"
  },
  "authors/": {
@@ -40,7 +40,7 @@
   "date": "2026-12-10"
  },
  "authors/anna-wray/": {
-  "hash": "7ddf2b520d86",
+  "hash": "beccada40958",
   "date": "2026-12-10"
  },
  "authors/adam-yusuf/": {
@@ -312,11 +312,11 @@
   "date": "2026-12-10"
  },
  "books/the-witness-who-couldn-t-speak/": {
-  "hash": "1fbdfdee9a5a",
+  "hash": "ccce6f84c350",
   "date": "2026-12-10"
  },
  "books/the-man-who-always-said-yes/": {
-  "hash": "52106ae8ecca",
+  "hash": "790a8c499123",
   "date": "2026-12-10"
  },
  "books/the-first-year/": {
@@ -368,28 +368,32 @@
   "date": "2026-12-10"
  },
  "series/returning-to-allah/": {
-  "hash": "606fc342e589",
-  "date": "2026-11-02"
+  "hash": "dce6429cd898",
+  "date": "2026-12-10"
  },
  "series/architecture-of-american-power/": {
-  "hash": "cad3fcc72223",
+  "hash": "832b77cd2aa7",
   "date": "2026-12-10"
  },
  "series/roads-not-taken/": {
-  "hash": "87c368bbdc16",
-  "date": "2026-11-02"
+  "hash": "b0174d7f0cde",
+  "date": "2026-12-10"
  },
  "series/meridian-sequence/": {
-  "hash": "60231c9481eb",
-  "date": "2026-11-02"
+  "hash": "908fcb3f90e3",
+  "date": "2026-12-10"
  },
  "series/dr-claire-shaw/": {
-  "hash": "69e0b0bcd5af",
-  "date": "2026-11-30"
+  "hash": "db1bb20e1976",
+  "date": "2026-12-10"
+ },
+ "series/nell-calder-mysteries/": {
+  "hash": "7a2650883a03",
+  "date": "2026-12-10"
  },
  "series/living-shia-tradition/": {
-  "hash": "61a4e8ef6351",
-  "date": "2026-11-30"
+  "hash": "d1897bfbd6ca",
+  "date": "2026-12-10"
  },
  "for-authors/": {
   "hash": "53e1c42d1e68",

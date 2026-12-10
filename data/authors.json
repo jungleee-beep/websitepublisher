@@ -492,7 +492,7 @@
     "color": "#5a4fa0",
     "tagline": "",
     "bio": [
-      "Anna Wray is the author of two mystery series: the Dr Claire Shaw novels, a psychological mystery series set in West Yorkshire, from The Patient Who Never Lied (Book One) to Someone Else’s Childhood (Book Ten), and the Nell Calder series, beginning with The Witness Who Couldn’t Speak and The Man Who Always Said Yes."
+      "Anna Wray is the author of two mystery series: the Dr Claire Shaw novels, a psychological mystery series set in West Yorkshire, from The Patient Who Never Lied (Book One) to Someone Else’s Childhood (Book Ten), and the Nell Calder Mysteries, set in and around Whitby, which begin with The Witness Who Couldn’t Speak and The Man Who Always Said Yes. Eight more Nell Calder books are coming soon."
     ],
     "links": {},
     "books": [
@@ -581,14 +581,14 @@
         "category": "Fiction",
         "amazon": "https://mybook.to/witnessspeak",
         "description": "A Nell Calder mystery.",
-        "series": "The Nell Calder Series, Book 1"
+        "series": "Nell Calder Mysteries, Book 1"
       },
       {
         "title": "The Man Who Always Said Yes",
         "category": "Fiction",
         "amazon": "https://mybook.to/saidyes",
         "description": "A Nell Calder mystery.",
-        "series": "The Nell Calder Series, Book 2"
+        "series": "Nell Calder Mysteries, Book 2"
       }
     ]
   },

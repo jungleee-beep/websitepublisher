@@ -120,3 +120,4 @@ p.about{max-width:700px}
 }
 @media (prefers-color-scheme:dark){.author-genre{color:color-mix(in srgb,var(--c) 50%,#fff)}}
 .book-page-info .subtitle{font:600 1.15rem/1.35 Arial,sans-serif;color:var(--muted);margin:-.2em 0 .9em}
+.coming-soon{margin:1.4em 0 0;padding:14px 18px;border:1px dashed var(--line);border-radius:10px;background:var(--card);max-width:700px}

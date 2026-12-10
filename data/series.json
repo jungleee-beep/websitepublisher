@@ -41,5 +41,16 @@
     "about": [
       "The three books are The Dictators We Love, The Governments We Unmade and The Ally We Never Question."
     ]
+  },
+  "Nell Calder Mysteries": {
+    "slug": "nell-calder-mysteries",
+    "collapse": true,
+    "comingSoon": 8,
+    "intro": "Some witnesses can't tell you what happened. Nell Calder's job is to find a way to ask.",
+    "about": [
+      "Nell is a Registered Intermediary on the North Yorkshire coast, called in when the police and the courts need to hear from someone who can't easily speak for themselves: a child, a man with a learning disability, a woman who repeats every word you say. She doesn't investigate. She doesn't take sides. She sits beside the witness, works out how they communicate, and makes sure that what they say is heard, and not what others decide they meant.",
+      "But Nell has her own unanswered question. Every evening since he was ten years old, her non-verbal brother Danny has laid out the same nine pieces of sea glass on a windowsill. Nobody in her family has ever asked him why.",
+      "Set in and around Whitby, among harbour lights, moorland roads and grey North Sea mornings, the Nell Calder Mysteries are quiet, gripping British crime novels about the people the system overlooks, and the patience it takes to finally listen."
+    ]
   }
 }
