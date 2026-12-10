@@ -29,5 +29,17 @@
       "Each book is complete on its own, so start anywhere. Together they explore memory, regret, second chances and the small choices that shape a whole life.",
       "For readers of The Midnight Library, A Man Called Ove and The Unlikely Pilgrimage of Harold Fry."
     ]
+  },
+  "The Architecture of American Power": {
+    "slug": "architecture-of-american-power",
+    "order": [
+      "The Dictators We Love",
+      "The Governments We Unmade",
+      "The Ally We Never Question"
+    ],
+    "intro": "A series by Sage Norden that traces nearly a century of US foreign policy through three lenses: the tyrants America protected, the governments it toppled and the alliance it exempts from scrutiny.",
+    "about": [
+      "The three books are The Dictators We Love, The Governments We Unmade and The Ally We Never Question."
+    ]
   }
 }
