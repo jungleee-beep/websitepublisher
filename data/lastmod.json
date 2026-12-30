@@ -1,11 +1,11 @@
 {
  "": {
-  "hash": "92cae7530600",
-  "date": "2026-12-10"
+  "hash": "7a058f441f85",
+  "date": "2026-12-30"
  },
  "authors/": {
-  "hash": "de3ade4904e1",
-  "date": "2026-12-10"
+  "hash": "48714e9b727d",
+  "date": "2026-12-30"
  },
  "authors/yusuf-hasan/": {
   "hash": "20cf2e45b093",
@@ -40,8 +40,8 @@
   "date": "2026-12-10"
  },
  "authors/anna-wray/": {
-  "hash": "5d9012606a4c",
-  "date": "2026-12-10"
+  "hash": "7e846c958efd",
+  "date": "2026-12-30"
  },
  "authors/adam-yusuf/": {
   "hash": "59f3a7b60bb2",
@@ -272,52 +272,76 @@
   "date": "2026-12-10"
  },
  "books/the-patient-who-never-lied/": {
-  "hash": "06a9350d35ca",
-  "date": "2026-12-10"
+  "hash": "69530a924cee",
+  "date": "2026-12-30"
  },
  "books/the-good-husband/": {
-  "hash": "f8aeb0c7f45e",
-  "date": "2026-12-10"
+  "hash": "a905f43b5e8a",
+  "date": "2026-12-30"
  },
  "books/what-the-patient-knew/": {
-  "hash": "0d03d886df5a",
-  "date": "2026-12-10"
+  "hash": "cec076fcf5ec",
+  "date": "2026-12-30"
  },
  "books/the-last-appointment/": {
-  "hash": "1c63d69ba1e0",
-  "date": "2026-12-10"
+  "hash": "f2ab796026ef",
+  "date": "2026-12-30"
  },
  "books/the-patient-upstairs/": {
-  "hash": "edc986a4ace9",
-  "date": "2026-12-10"
+  "hash": "6db32a200984",
+  "date": "2026-12-30"
  },
  "books/the-doctor-in-the-chair/": {
-  "hash": "37e3c8481f2b",
-  "date": "2026-12-10"
+  "hash": "3224d37e514a",
+  "date": "2026-12-30"
  },
  "books/the-woman-in-room-seven/": {
-  "hash": "ac4d9e6e0459",
-  "date": "2026-12-10"
+  "hash": "fd9a59b2b915",
+  "date": "2026-12-30"
  },
  "books/the-memory-she-never-had/": {
-  "hash": "c102ba6ea624",
-  "date": "2026-12-10"
+  "hash": "3cda401a3cf6",
+  "date": "2026-12-30"
  },
  "books/the-silence-between-sessions/": {
-  "hash": "2e6ced145c7d",
-  "date": "2026-12-10"
+  "hash": "29b4309a39ba",
+  "date": "2026-12-30"
  },
  "books/someone-else-s-childhood/": {
-  "hash": "cd16961206b1",
-  "date": "2026-12-10"
+  "hash": "30e316053488",
+  "date": "2026-12-30"
  },
  "books/the-witness-who-couldn-t-speak/": {
-  "hash": "79569d4d1633",
-  "date": "2026-12-10"
+  "hash": "7e5a4b4c0028",
+  "date": "2026-12-30"
  },
  "books/the-man-who-always-said-yes/": {
-  "hash": "99fac2ff24d3",
-  "date": "2026-12-10"
+  "hash": "94283d37ce4d",
+  "date": "2026-12-30"
+ },
+ "books/the-words-they-gave-her/": {
+  "hash": "795c01e2e36f",
+  "date": "2026-12-30"
+ },
+ "books/the-woman-who-repeated-everything/": {
+  "hash": "96a7269c778a",
+  "date": "2026-12-30"
+ },
+ "books/nothing-she-could-tell-them/": {
+  "hash": "2817655002f1",
+  "date": "2026-12-30"
+ },
+ "books/the-second-interview/": {
+  "hash": "bb0f73d98aa5",
+  "date": "2026-12-30"
+ },
+ "books/the-boy-in-the-drawing/": {
+  "hash": "cedf586f51c2",
+  "date": "2026-12-30"
+ },
+ "books/the-answer-was-always-no/": {
+  "hash": "6266b54c0a1f",
+  "date": "2026-12-30"
  },
  "books/the-first-year/": {
   "hash": "d573f404b7fb",
@@ -388,8 +412,8 @@
   "date": "2026-12-10"
  },
  "series/nell-calder-mysteries/": {
-  "hash": "efdee8af776d",
-  "date": "2026-12-10"
+  "hash": "79d259e368d8",
+  "date": "2026-12-30"
  },
  "series/living-shia-tradition/": {
   "hash": "d1897bfbd6ca",

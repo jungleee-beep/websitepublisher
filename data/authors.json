@@ -492,7 +492,7 @@
     "color": "#5a4fa0",
     "tagline": "",
     "bio": [
-      "Anna Wray is the author of two mystery series: the Dr Claire Shaw novels, a psychological mystery series set in West Yorkshire, from The Patient Who Never Lied (Book One) to Someone Else’s Childhood (Book Ten), and the Nell Calder Mysteries, set in and around Whitby, which begin with The Witness Who Couldn’t Speak and The Man Who Always Said Yes. Eight more Nell Calder books are coming soon."
+      "Anna Wray is the author of two mystery series: the Dr Claire Shaw novels, a psychological mystery series set in West Yorkshire, from The Patient Who Never Lied (Book One) to Someone Else’s Childhood (Book Ten), and the Nell Calder Mysteries, set in and around Whitby, from The Witness Who Couldn’t Speak (Book One) to The Answer Was Always No (Book Eight). Two more Nell Calder books are coming soon."
     ],
     "links": {},
     "books": [
@@ -589,6 +589,48 @@
         "amazon": "https://mybook.to/saidyes",
         "description": "A young woman drowns, and a vulnerable man's apparent confession seems to seal his fate. But Nell Calder discovers that his lifelong instinct to please others may have made him the perfect suspect. Against the haunting backdrop of the North Yorkshire coast, a gripping psychological mystery unfolds about manipulation, misplaced trust and the dangerous difference between agreement and truth.",
         "series": "Nell Calder Mysteries, Book 2"
+      },
+      {
+        "title": "The Words They Gave Her",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/thewords",
+        "description": "Fifteen-year-old Chloe Dent has accused her PE teacher of abuse, but her police interview is full of words she never uses. The defence calls in psychologist Dr Claire Shaw, and even Nell suspects the girl has been coached. Then Chloe lets slip small details that don't fit the story she was given. Someone put words in her mouth, but that doesn't mean she's lying.",
+        "series": "Nell Calder Mysteries, Book 3"
+      },
+      {
+        "title": "The Woman Who Repeated Everything",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/womanrepeated",
+        "description": "When support worker Tasha Reed is found dead below the cliffs at Kettleness, it looks like a tragic fall. The only witness is Marnie Kell, who speaks almost entirely in phrases she has heard others say. The police hear nonsense. Nell hears pieces of a conversation, a car and a radio, and one line spoken in a man's voice: \"Nobody listens to a parrot, sweetheart.\"",
+        "series": "Nell Calder Mysteries, Book 4"
+      },
+      {
+        "title": "Nothing She Could Tell Them",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/nothingshe",
+        "description": "Joan Ridley, a retired jet carver, can no longer speak or write after a stroke, but she knows what she saw the night the man next door died at her Whitby care home. His death was put down to natural causes. Joan keeps tapping her watch and pointing at her door, and with every small stroke she loses a little more. Nell must find a way to record her evidence before there's nothing left to ask.",
+        "series": "Nell Calder Mysteries, Book 5"
+      },
+      {
+        "title": "The Second Interview",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/secondinterview",
+        "description": "A police review into the closed Ravensmoor Hall school finally gives Lee Garside a second chance to be heard, twenty years after he was dismissed as unreliable. But this time Nell can't sit beside him. She is a witness herself, questioned about what her family said in 2000. As the two interviews run side by side, Nell learns that her own memory may be the least reliable account of all.",
+        "series": "Nell Calder Mysteries, Book 6"
+      },
+      {
+        "title": "The Boy in the Drawing",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/boydrawing",
+        "description": "Six-year-old Finn Halloran keeps drawing the same man: a blue boat, and a hand with only four fingers. The man looks exactly like Finn's great-uncle, a fisherman lost at sea years ago whose name is on the village memorial. In tight-knit Runswick Bay no one wants to listen. Nell knows a child's drawing can tell the truth that every adult has agreed to bury.",
+        "series": "Nell Calder Mysteries, Book 7"
+      },
+      {
+        "title": "The Answer Was Always No",
+        "category": "Fiction",
+        "amazon": "https://mybook.to/alwaysno",
+        "description": "Lauren Pike has been beaten in her own home and remembers nothing. Her housemate Megan, who has Down syndrome, was there, but she answers \"no\" to every question, even when asked her own name. The police are ready to give up on her as a witness. Over five tense sessions in a single interview room, Nell begins to suspect that Megan's \"no\" is not a refusal. It's an order she's been told to obey.",
+        "series": "Nell Calder Mysteries, Book 8"
       }
     ]
   },
